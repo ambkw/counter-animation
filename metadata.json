@@ -1,0 +1,6 @@
+{
+  "name": "Générateur de GIF de Compteur",
+  "description": "Créez des compteurs animés personnalisés sous forme de fichiers GIF ou Vidéo avec une totale liberté de style : polices, couleurs, dégradés aléatoires, dimensions et vitesses réglables !",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
